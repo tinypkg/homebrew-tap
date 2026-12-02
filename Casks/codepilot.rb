@@ -1,13 +1,13 @@
 cask "codepilot" do
-  version "0.68.0"
+  version "0.69.0"
 
   on_arm do
-    sha256 "922f7f897c29ba10c7fcdbc3f4769da886997226578e1f6d891aa22ded06749c"
+    sha256 "4e15396e6c1085ff92195cfc337847a71d1f74dffde54c3ec406ca8285cdc48a"
 
     url "https://github.com/op7418/CodePilot/releases/download/v#{version}/CodePilot-#{version}-arm64.dmg"
   end
   on_intel do
-    sha256 "32c775fb97acfd5fa28f5681d8d74a4552bf89ae4f41e1dc25a95b8d62479c28"
+    sha256 "9b9720716a908f76a727526f5658535f3887cc644249e9bd7a0b4da1da97ff8d"
 
     url "https://github.com/op7418/CodePilot/releases/download/v#{version}/CodePilot-#{version}-x64.dmg"
   end
