@@ -1,24 +1,24 @@
 class MiseBin < Formula
   desc "The front-end to your dev env (polyglot version manager)"
   homepage "https://mise.jdx.dev/"
-  version "2026.11.16"
+  version "2026.12.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/jdx/mise/releases/download/v2026.11.16/mise-v2026.11.16-macos-arm64"
-      sha256 "da2c930d2d1b11577496bc6ea366473f3096bcf6e9b3ffa8738491904d5f5234"
+      url "https://github.com/jdx/mise/releases/download/v2026.12.0/mise-v2026.12.0-macos-arm64"
+      sha256 "0236d4bd4865644b7979679e3c930c45ff8b548635b8d68da07f2e2c282afabd"
 
       def install
-        bin.install "mise-v2026.11.16-macos-arm64" => "mise"
+        bin.install "mise-v2026.12.0-macos-arm64" => "mise"
       end
     end
     if Hardware::CPU.intel?
-      url "https://github.com/jdx/mise/releases/download/v2026.11.16/mise-v2026.11.16-macos-x64"
-      sha256 "9ee94be6fa176cc64b7998c294bca443e8752fe6c48aa879eb031217abd620ad"
+      url "https://github.com/jdx/mise/releases/download/v2026.12.0/mise-v2026.12.0-macos-x64"
+      sha256 "da4db397510e1845d1649798c327475a94e8fac0424a6e02d1841362161cf571"
 
       def install
-        bin.install "mise-v2026.11.16-macos-x64" => "mise"
+        bin.install "mise-v2026.12.0-macos-x64" => "mise"
       end
     end
   end
