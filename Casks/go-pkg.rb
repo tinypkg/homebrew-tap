@@ -4,9 +4,9 @@
 cask "go-pkg" do
   arch arm: "arm64", intel: "amd64"
 
-  version "1.27.4"
-  sha256 arm:   "2c13315bb6e702283547083be8f43803d178355ff74e9e7ff2692175b1655760",
-         intel: "98b6668684006873a3befee5cf155a110f79c3156ac718ddf45f59e4043a16b9"
+  version "1.27.5"
+  sha256 arm:   "43fef1a7f943c66f787a6faa68e63214c8b7005fe68545fc98316150dd1dc2f8",
+         intel: "bbb08a92a0f2be55a7223c6bd6856f2ef08943259fbb3544220d8087c974d636"
 
   # Official download URL from go.dev
   url "https://go.dev/dl/go#{version}.darwin-#{arch}.pkg"
