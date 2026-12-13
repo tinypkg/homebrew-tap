@@ -1,13 +1,13 @@
 cask "recordly" do
-  version "1.4.0"
+  version "2.0.0"
 
   on_arm do
-    sha256 "520ee1d5570f2342e126306eda84b95e442c844b6f0e84c6e81c208445be8cc4"
+    sha256 "f677651004c7bf30830f9cd57aedf6d26cfb2ea46f46a661d7ed62fac4e58ea6"
 
     url "https://github.com/webadderallorg/Recordly/releases/download/v#{version}/Recordly-arm64.dmg"
   end
   on_intel do
-    sha256 "f478afef1c37adb8d4df9e0c0cdecde99df6f3131e34629ad3f5c3c8c226d1b5"
+    sha256 "9221d0811865893190ee8ccb5adfd4abb4e1ac96a16fdfc965dd48a68aa28a26"
 
     url "https://github.com/webadderallorg/Recordly/releases/download/v#{version}/Recordly-x64.dmg"
   end
