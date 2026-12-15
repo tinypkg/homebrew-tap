@@ -1,6 +1,6 @@
 cask "horseMD" do
-  version "0.14.10"
-  sha256 "1950bb5b7a96c3b9f9b9b6c3a555beb82ccb540876bde30cf023bcbfc25fb833"
+  version "0.14.15"
+  sha256 "c83776d1db2253634497b5869ba7a8b6c8ced869e16aab62685d6ee8f54bb754"
 
   url "https://github.com/BND-1/horseMD/releases/download/v#{version}/HorseMD-#{version}-arm64.dmg"
   name "HorseMD"
