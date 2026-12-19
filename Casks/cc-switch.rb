@@ -1,6 +1,6 @@
 cask "cc-switch" do
-  version "4.0.58"
-  sha256 "1bd9ab37d8707dc9f3ad2f8eae31c2c194adc83c984aaf19a1ea47da1428eacb"
+  version "4.0.59"
+  sha256 "97a99ec6a5e19d89fcf2561922093c1809d6e69a04c797e64dfbd6fff5da837f"
 
   url "https://github.com/farion1231/cc-switch/releases/download/v#{version}/CC-Switch-v#{version}-macOS.tar.gz"
   name "CC Switch"
