@@ -1,24 +1,24 @@
 class Snout < Formula
   desc "Rime input method initialization and update tool - supports Wanxiang/Wusong/Baishuang/Bohe schemes"
   homepage "https://github.com/ca-x/snout"
-  version "0.6.2"
+  version "0.7.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/ca-x/snout/releases/download/v0.6.2/snout-v0.6.2-macos-aarch64"
-      sha256 "670ec8fbec0cbd184656f7884a13a4c64088ce146b8f80fba961a400fc08efad"
+      url "https://github.com/ca-x/snout/releases/download/v0.7.0/snout-v0.7.0-macos-aarch64"
+      sha256 "a6eb0afa493014bbea305c195c5006a7a3ed661530de0fb5cce59e7343f2dd32"
 
       def install
-        bin.install "snout-v0.6.2-macos-aarch64" => "snout"
+        bin.install "snout-v0.7.0-macos-aarch64" => "snout"
       end
     end
     if Hardware::CPU.intel?
-      url "https://github.com/ca-x/snout/releases/download/v0.6.2/snout-v0.6.2-macos-x86_64"
-      sha256 "d60416ed29287947fd2afb51d9814723876a466d6eb8d142e32274fa007816b9"
+      url "https://github.com/ca-x/snout/releases/download/v0.7.0/snout-v0.7.0-macos-x86_64"
+      sha256 "49645d653792bfeeadde56233ef2d7a976edeff7cd1fb1fb6de3eb7133119ae4"
 
       def install
-        bin.install "snout-v0.6.2-macos-x86_64" => "snout"
+        bin.install "snout-v0.7.0-macos-x86_64" => "snout"
       end
     end
   end
