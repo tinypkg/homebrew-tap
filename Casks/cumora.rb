@@ -1,11 +1,11 @@
 cask "cumora" do
-  version "0.18.12"
+  version "0.20.0"
   on_arm do
-    sha256 "031bc62943eb88932eaba299e43dc9b0a60c3dc36f89e3e0a34d9691297cc504"
+    sha256 "519300dd623b56cf4df3f7e53ba632b8a9d25cf0e276b656c46c45a4dd050bd9"
     url "https://updates.cumora.ai/Cumora-#{version}-arm64.dmg"
   end
   on_intel do
-    sha256 "3399d91341f3aeee8e62d03e2eb9c9cf733c8d0f3241bae1a8d5387ccaf91a75"
+    sha256 "c884ec654b71476be59f9111dfa43eabc6da1120e43f961f5ec215dd4fd067d1"
     url "https://updates.cumora.ai/Cumora-#{version}.dmg"
   end
 
