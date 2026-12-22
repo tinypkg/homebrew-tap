@@ -1,13 +1,13 @@
 cask "lzc-client-desktop" do
-  version "2.1.3"
+  version "2.1.4"
 
   on_intel do
-    sha256 "db0e20374994b1dfd423858569751fd4867945379de635785d6a92fd8e629647"
+    sha256 "39d3e18547bb560a46731e5de2018d277c333cef85f25205c84f408d13a01e14"
     url "https://dl.lazycat.cloud/client/desktop/stable/lzc-client-desktop_v#{version}_x64.dmg"
   end
 
   on_arm do
-    sha256 "117f7e1c2634a515e65b0e3471c951b521eee7b32b15d1f6a56f1f0c80586075"
+    sha256 "40e29fa068b576e67a500a48208b28181da9545ca0e8007b416331385bc28ba8"
     url "https://dl.lazycat.cloud/client/desktop/stable/lzc-client-desktop_v#{version}_arm64.dmg"
   end
 
