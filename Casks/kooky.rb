@@ -1,6 +1,6 @@
 cask "kooky" do
-  version "0.52.0"
-  sha256 "a5c9ffa7f39fe48c31ba5b7bdbf4bf05f97b49166323d24f27df3f674767b7e0"
+  version "0.52.2"
+  sha256 "4a1f6375b1b1da0f72ed81284c8912585e00ca57125bc2070b7198c366e2107a"
 
   url "https://github.com/iAmCorey/kooky/releases/download/v#{version}/Kooky-v#{version}.dmg"
   name "Kooky"
