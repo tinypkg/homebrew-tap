@@ -1,21 +1,21 @@
 class CcSwitchCli < Formula
   desc "A cross-platform CLI All-in-One assistant tool for Claude Code, Codex & Gemini CLI"
   homepage "https://github.com/SaladDay/cc-switch-cli"
-  version "5.13.0"
+  version "5.13.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/SaladDay/cc-switch-cli/releases/download/v5.13.0/cc-switch-cli-darwin-arm64.tar.gz"
-      sha256 "80015d13235587ff8817848ba744dde716d73bc624debed8ee028eb1307fe91f"
+      url "https://github.com/SaladDay/cc-switch-cli/releases/download/v5.13.1/cc-switch-cli-darwin-arm64.tar.gz"
+      sha256 "2fe998437286a985a95199d822c22a166da24e85c07b05df6f9abb43859bef80"
 
       def install
         bin.install "cc-switch"
       end
     end
     if Hardware::CPU.intel?
-      url "https://github.com/SaladDay/cc-switch-cli/releases/download/v5.13.0/cc-switch-cli-darwin-x64.tar.gz"
-      sha256 "1c8ff8b8337fbed27f57e7a20bdc26be3b0bfa6e8837854f147641dfa8dd93e8"
+      url "https://github.com/SaladDay/cc-switch-cli/releases/download/v5.13.1/cc-switch-cli-darwin-x64.tar.gz"
+      sha256 "850647085e5bf9681799b0fefb3a1ec078644736df28a6396efbd4258a8b1bcd"
 
       def install
         bin.install "cc-switch"
